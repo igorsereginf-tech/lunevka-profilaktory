@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Профилакторий "Луневка" | Оздоровительный комплекс</title>
+    <meta name="description" content="Оздоровительный комплекс 'Луневка' - свежий воздух, лес, река Орда. Комфортные номера для отдыха и восстановления.">
+    <meta name="keywords" content="профилакторий, отдых, оздоровление, Луневка, номера, бронирование">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+</head>
+<body>
+    <!-- Частицы фона -->
+    <div class="particles" id="particles"></div>
+    
+    <!-- Индикатор прокрутки -->
+    <div class="scroll-indicator" id="scrollIndicator"></div>
+    
+    <!-- Навигация -->
+    <header id="header">
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <i class="fas fa-spa logo-icon"></i>
+                    <span>Профилакторий "Луневка"</span>
+                </div>
+                
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Открыть меню">
+                    <i class="fas fa-bars"></i>
+                </button>
+                
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home" class="nav-link">Главная</a></li>
+                    <li><a href="#about" class="nav-link">О нас</a></li>
+                    <li><a href="#rooms" class="nav-link">Номера</a></li>
+                    <li><a href="#services" class="nav-link">Услуги</a></li>
+                    <li><a href="#contact" class="nav-link">Контакты</a></li>
+                </ul>
+                
+                <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+    
+    <!-- Главная секция -->
+    <section id="home" class="hero">
+        <div class="hero-bg"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Оздоровительный <span class="gradient-text">комплекс</span></h1>
+                <p class="hero-subtitle">Свежий воздух, хвойный лес, река Орда. Идеальное место для отдыха и восстановления</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary btn-pulse">
+                        <i class="fas fa-calendar-check"></i> Забронировать номер
+                    </a>
+                    <a href="#rooms" class="btn btn-secondary">
+                        <i class="fas fa-bed"></i> Посмотреть номера
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Прокрутка вниз -->
+        <div class="scroll-down">
+            <a href="#about" class="scroll-down-btn">
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </div>
+    </section>
+    
+    <!-- Статистика -->
+    <section class="stats animate-on-scroll">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <h3 id="stat1">0</h3>
+                    <p>Удовлетворённых гостей</p>
+                </div>
+                <div class="stat-item">
+                    <h3 id="stat2">0</h3>
+                    <p>Номеров в комплексе</p>
+                </div>
+                <div class="stat-item">
+                    <h3 id="stat3">0</h3>
+                    <p>Лет успешной работы</p>
+                </div>
+                <div class="stat-item">
+                    <h3 id="stat4">0</h3>
+                    <p>Гектаров лесной территории</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+<!-- О нас -->
+<section id="about">
+    <div class="container">
+        <div class="section-title">
+            <h2 class="animate-title">О нашем комплексе</h2>
+            <p class="animate-title">Уникальное место для восстановления сил и здоровья</p>
+        </div>
+        
+        <div class="about-content">
+            <div class="about-text animate-on-scroll">
+                <h3>Расположение в экологически чистом районе</h3>
+                <p>Наш профилакторий расположен в живописном месте на берегу реки Орда, в окружении хвойного леса. Чистый воздух, насыщенный фитонцидами, способствует укреплению иммунитета и улучшению общего состояния здоровья.</p>
+                
+                <h3>Комфорт и уют</h3>
+                <p>Мы предлагаем комфортабельные номера, оснащенные всем необходимым для приятного отдыха. В каждом номере: современная мебель, санузел, телевизор, бесплатный Wi-Fi.</p>
+                
+                <h3>Инфраструктура</h3>
+                <ul class="features-list">
+                    <li><i class="fas fa-check"></i> Столовая с диетическим питанием</li>
+                    <li><i class="fas fa-check"></i> Пляж</li>
+                    <li><i class="fas fa-check"></i> Зона для пикников</li>
+                    <li><i class="fas fa-check"></i> Детская площадка</li>
+                    <li><i class="fas fa-check"></i> Беседки для отдыха</li>
+                    <li><i class="fas fa-check"></i> Прокат спортивного инвентаря</li>
+                </ul>
+                
+                <div class="about-stats">
+                    <div class="stat">
+                        <span class="stat-number">12</span>
+                        <span class="stat-label">гектаров территории</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">85%</span>
+                        <span class="stat-label">лесной массив</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">500м</span>
+                        <span class="stat-label">до реки Орда</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="about-image-container animate-on-scroll">
+                <!-- Основное изображение комплекса -->
+                <div class="about-image-main">
+                    <img src="images/complex-main.jpg" 
+                         alt="Профилакторий Луневка - главный корпус"
+                         loading="lazy"
+                         class="complex-image"
+                         id="mainComplexImage">
+                    
+                    <!-- Эффект при наведении -->
+                    <div class="image-overlay">
+                        <button class="image-zoom-btn" aria-label="Увеличить изображение">
+                            <i class="fas fa-expand-arrows-alt"></i>
+                        </button>
+                        <button class="image-play-btn" aria-label="Включить видеоэкскурсию">
+                            <i class="fas fa-play"></i>
+                        </button>
+                    </div>
+                    
+                    <!-- Индикатор загрузки -->
+                    <div class="image-loader" id="imageLoader">
+                        <div class="loader-spinner"></div>
+                        <p>Загрузка изображения...</p>
+                    </div>
+                </div>
+                
+                <!-- Миниатюры для галереи -->
+                <div class="image-thumbnails">
+                    <div class="thumbnail active" data-image="images/complex-main.jpg" data-title="Главный корпус">
+                        <img src="images/complex-thumb1.jpg" alt="Главный корпус" loading="lazy">
+                        <div class="thumbnail-overlay">
+                            <span>Главный корпус</span>
+                        </div>
+                    </div>
+                    <div class="thumbnail" data-image="images/complex-territory.jpg" data-title="Территория комплекса">
+                        <img src="images/complex-thumb2.jpg" alt="Территория" loading="lazy">
+                        <div class="thumbnail-overlay">
+                            <span>Территория</span>
+                        </div>
+                    </div>
+                    <div class="thumbnail" data-image="images/complex-view.jpg" data-title="Вид на реку">
+                        <img src="images/complex-thumb3.jpg" alt="Вид на реку" loading="lazy">
+                        <div class="thumbnail-overlay">
+                            <span>Вид на реку</span>
+                        </div>
+                    </div>
+                    <div class="thumbnail" data-image="images/complex-pool.jpg" data-title="Бассейн">
+                        <img src="images/complex-thumb4.jpg" alt="Бассейн" loading="lazy">
+                        <div class="thumbnail-overlay">
+                            <span>Бассейн</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Подпись к изображению -->
+                <div class="image-caption">
+                    <p><i class="fas fa-info-circle"></i> Главный корпус профилактория "Луневка"</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Фотогалерея комплекса -->
+        <div class="complex-features animate-on-scroll visible">
+            <h3>Фотогалерея комплекса</h3>
+            <div class="features-grid">
+                <div class="feature-image">
+                    <img src="images/room1.jpg" alt="Стандартный номер" loading="lazy">
+                    <div class="feature-overlay">
+                        <h4>Стандартный номер</h4>
+                        <p>Комфортабельный номер с видом на лес</p>
+                    </div>
+                </div>
+                <div class="feature-image">
+                    <img src="images/room2.jpg" alt="Люкс номер" loading="lazy">
+                    <div class="feature-overlay">
+                        <h4>Люкс номер</h4>
+                        <p>Просторный номер с балконом и видом на реку</p>
+                    </div>
+                </div>
+                <div class="feature-image">
+                    <img src="images/room3.jpg" alt="Комфорт номер" loading="lazy">
+                    <div class="feature-overlay">
+                        <h4>Комфорт номер</h4>
+                        <p>Уютный номер для семейного отдыха</p>
+                    </div>
+                </div>
+                <div class="feature-image">
+                    <img src="images/nature1.jpg" alt="Хвойный лес" loading="lazy">
+                    <div class="feature-overlay">
+                        <h4>Хвойный лес</h4>
+                        <p>Прогулки по живописным лесным тропам</p>
+                    </div>
+                </div>
+                <div class="feature-image">
+                    <img src="images/nature2.jpg" alt="Река Орда" loading="lazy">
+                    <div class="feature-overlay">
+                        <h4>Река Орда</h4>
+                        <p>Вид на реку с территории комплекса</p>
+                    </div>
+                </div>
+                <div class="feature-image">
+                    <img src="images/territory2.jpg" alt="Пляж" loading="lazy">
+                    <div class="feature-overlay">
+                        <h4>Пляж</h4>
+                        <p>Чистый песчаный берег реки Орда</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Модальное окно для увеличенного изображения -->
+<div class="modal" id="imageModal">
+    <div class="modal-content">
+        <div class="modal-close" id="modalClose">&times;</div>
+        <div class="modal-body">
+            <img id="modalImage" src="" alt="" class="modal-image">
+            <div class="modal-caption">
+                <h3 id="modalTitle"></h3>
+                <p id="modalDescription"></p>
+            </div>
+            <div class="modal-navigation">
+                <button class="modal-nav prev" id="prevImage">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <span class="image-counter">1 / 4</span>
+                <button class="modal-nav next" id="nextImage">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+    
+    <!-- Номера -->
+    <section id="rooms" class="rooms-section">
+        <div class="container">
+            <div class="section-title">
+                <h2 class="animate-title">Наши номера</h2>
+                <p class="animate-title">Выберите оптимальный вариант для вашего отдыха</p>
+            </div>
+            
+            <div class="pricing">
+                <div class="pricing-grid">
+                    <!-- Стандартный номер -->
+                    <div class="pricing-card animate-on-scroll">
+                        <div class="room-type">Стандарт</div>
+                        <h3>Эконом</h3>
+                        <div class="price">2 500<span class="price-period">/сутки</span></div>
+                        <div class="room-features">
+                            <p><i class="fas fa-user"></i> До 2 человек</p>
+                            <p><i class="fas fa-expand-arrows-alt"></i> 18 м²</p>
+                            <p><i class="fas fa-bed"></i> 1 двуспальная кровать</p>
+                        </div>
+                        <ul class="room-amenities">
+                            <li><i class="fas fa-check"></i> Собственный санузел</li>
+                            <li><i class="fas fa-check"></i> Телевизор</li>
+                            <li><i class="fas fa-check"></i> Wi-Fi</li>
+                            <li><i class="fas fa-check"></i> Холодильник</li>
+                            <li><i class="fas fa-times"></i> Кондиционер</li>
+                            <li><i class="fas fa-times"></i> Вид на реку</li>
+                        </ul>
+                        <button class="btn btn-secondary book-room" data-room="Эконом">
+                            <i class="fas fa-calendar-plus"></i> Забронировать
+                        </button>
+                    </div>
+                    
+                    <!-- Комфорт номер -->
+                    <div class="pricing-card popular animate-on-scroll">
+                        <div class="popular-badge">Популярный</div>
+                        <div class="room-type">Комфорт</div>
+                        <h3>Стандарт+</h3>
+                        <div class="price">3 800<span class="price-period">/сутки</span></div>
+                        <div class="room-features">
+                            <p><i class="fas fa-user"></i> До 3 человек</p>
+                            <p><i class="fas fa-expand-arrows-alt"></i> 25 м²</p>
+                            <p><i class="fas fa-bed"></i> 1 двуспальная + 1 односпальная</p>
+                        </div>
+                        <ul class="room-amenities">
+                            <li><i class="fas fa-check"></i> Собственный санузел</li>
+                            <li><i class="fas fa-check"></i> Телевизор + кабельное ТВ</li>
+                            <li><i class="fas fa-check"></i> Wi-Fi</li>
+                            <li><i class="fas fa-check"></i> Холодильник</li>
+                            <li><i class="fas fa-check"></i> Кондиционер</li>
+                            <li><i class="fas fa-check"></i> Вид на лес</li>
+                        </ul>
+                        <button class="btn btn-primary book-room" data-room="Стандарт+">
+                            <i class="fas fa-calendar-plus"></i> Забронировать
+                        </button>
+                    </div>
+                    
+                    <!-- Люкс номер -->
+                    <div class="pricing-card animate-on-scroll">
+                        <div class="room-type">Люкс</div>
+                        <h3>Семейный</h3>
+                        <div class="price">5 500<span class="price-period">/сутки</span></div>
+                        <div class="room-features">
+                            <p><i class="fas fa-user"></i> До 4 человек</p>
+                            <p><i class="fas fa-expand-arrows-alt"></i> 35 м²</p>
+                            <p><i class="fas fa-bed"></i> 2 двуспальные кровати</p>
+                        </div>
+                        <ul class="room-amenities">
+                            <li><i class="fas fa-check"></i> Собственный санузел с ванной</li>
+                            <li><i class="fas fa-check"></i> Телевизор + Smart TV</li>
+                            <li><i class="fas fa-check"></i> Wi-Fi</li>
+                            <li><i class="fas fa-check"></i> Холодильник + мини-бар</li>
+                            <li><i class="fas fa-check"></i> Кондиционер</li>
+                            <li><i class="fas fa-check"></i> Вид на реку + балкон</li>
+                        </ul>
+                        <button class="btn btn-secondary book-room" data-room="Семейный">
+                            <i class="fas fa-calendar-plus"></i> Забронировать
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Услуги -->
+    <section id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2 class="animate-title">Дополнительные услуги</h2>
+                <p class="animate-title">Мы заботимся о вашем комфорте и здоровье</p>
+            </div>
+            
+            <div class="features">
+                <div class="features-grid">
+                    <div class="feature-card animate-on-scroll">
+                        <div class="feature-icon">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <h3>Питание</h3>
+                        <p>Трёхразовое диетическое питание по системе "шведский стол". Учитываем индивидуальные потребности и рекомендации врачей.</p>
+                        <div class="service-price">
+                            <span class="price-label">Стоимость:</span>
+                            <span class="price-value">800 ₽/день</span>
+                        </div>
+                    </div>
+                    
+                    <div class="feature-card animate-on-scroll">
+                        <div class="feature-icon">
+                            <i class="fas fa-hiking"></i>
+                        </div>
+                        <h3>Экскурсии</h3>
+                        <p>Пешие и велосипедные экскурсии по живописным местам, посещение местных достопримечательностей с гидом.</p>
+                        <div class="service-price">
+                            <span class="price-label">Стоимость:</span>
+                            <span class="price-value">от 500 ₽</span>
+                        </div>
+                    </div>
+                    
+                    <div class="feature-card animate-on-scroll">
+                        <div class="feature-icon">
+                            <i class="fas fa-spa"></i>
+                        </div>
+                        <h3>SPA-услуги</h3>
+                        <p>Массаж, баня, сауна, фитобочка. Процедуры для расслабления и восстановления под руководством опытных специалистов.</p>
+                        <div class="service-price">
+                            <span class="price-label">Стоимость:</span>
+                            <span class="price-value">от 1 200 ₽</span>
+                        </div>
+                    </div>
+                    
+                    <div class="feature-card animate-on-scroll">
+                        <div class="feature-icon">
+                            <i class="fas fa-bicycle"></i>
+                        </div>
+                        <h3>Прокат</h3>
+                        <p>Велосипеды, лодки, спортивный инвентарь. Все необходимое для активного отдыха на свежем воздухе.</p>
+                        <div class="service-price">
+                            <span class="price-label">Стоимость:</span>
+                            <span class="price-value">от 300 ₽/час</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Контакты и бронирование -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-title">
+                <h2 class="animate-title">Контакты и бронирование</h2>
+                <p class="animate-title">Свяжитесь с нами для уточнения деталей</p>
+            </div>
+            
+            <div class="contact-wrapper">
+                <div class="contact-info animate-on-scroll">
+                    <h3>Контактная информация</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Адрес</h4>
+                            <p>Республика Башкортостан, Кармаскалинский район, с. Луневка, ул. Лесная, 15</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Телефон</h4>
+                            <p><a href="tel:+79191234567">+7 (919) 123-45-67</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p><a href="mailto:info@lunevka.ru">info@lunevka.ru</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Режим работы</h4>
+                            <p>Круглосуточно, без выходных</p>
+                            <p>Заезд: с 14:00</p>
+                            <p>Выезд: до 12:00</p>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="ВКонтакте"><i class="fab fa-vk"></i></a>
+                        <a href="#" class="social-link" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
+                        <a href="#" class="social-link" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="contact-form animate-on-scroll">
+                    <h3>Форма бронирования</h3>
+                    <form id="bookingForm">
+                        <div class="form-group">
+                            <input type="text" id="name" class="form-input" placeholder=" " required>
+                            <label for="name" class="form-label">Ваше имя</label>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="tel" id="phone" class="form-input" placeholder=" " required>
+                            <label for="phone" class="form-label">Телефон</label>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" id="email" class="form-input" placeholder=" ">
+                            <label for="email" class="form-label">Email (необязательно)</label>
+                        </div>
+                        
+                        <div class="form-group">
+                            <select id="roomType" class="form-input" required>
+                                <option value="">Выберите тип номера</option>
+                                <option value="Эконом">Эконом (2 500 ₽/сутки)</option>
+                                <option value="Стандарт+">Стандарт+ (3 800 ₽/сутки)</option>
+                                <option value="Семейный">Семейный (5 500 ₽/сутки)</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="date" id="checkin" class="form-input" required>
+                                <label for="checkin" class="form-label">Дата заезда</label>
+                            </div>
+                            
+                            <div class="form-group">
+                                <input type="date" id="checkout" class="form-input" required>
+                                <label for="checkout" class="form-label">Дата выезда</label>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea id="message" class="form-input" rows="4" placeholder=" "></textarea>
+                            <label for="message" class="form-label">Дополнительные пожелания</label>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i> Отправить заявку
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+  <!-- OpenStreetMap -->
+<section class="map-section">
+    <div class="container">
+        <div class="section-title">
+            <h2 class="animate-title">Наше расположение</h2>
+        </div>
+        
+        <div class="map-wrapper animate-on-scroll">
+            <div class="map-frame">
+                <iframe 
+                    src="https://www.openstreetmap.org/export/embed.html?bbox=56.0962,54.4743,56.1422,54.4943&layer=mapnik&marker=54.4843,56.1192"
+                    width="100%" 
+                    height="400" 
+                    style="border: 1px solid #ccc; border-radius: 20px;"
+                    title="Расположение профилактория Луневка">
+                </iframe>
+                
+                <div class="map-links">
+                    <a href="https://www.openstreetmap.org/?mlat=54.4843&mlon=56.1192#map=14/54.4843/56.1192" 
+                       target="_blank" 
+                       class="btn btn-sm btn-secondary">
+                        <i class="fas fa-external-link-alt"></i> Открыть в новой вкладке
+                    </a>
+                    
+                    <a href="https://yandex.ru/maps/?pt=56.1192,54.4843&z=14&l=map" 
+                       target="_blank" 
+                       class="btn btn-sm btn-primary">
+                        <i class="fab fa-yandex"></i> Открыть в Яндекс.Картах
+                    </a>
+                </div>
+            </div>
+            
+            <div class="directions-info">
+                <h3><i class="fas fa-route"></i> Маршрут из Уфы:</h3>
+                <ol>
+                    <li>Выезжайте из Уфы по трассе М5 (Челябинский тракт)</li>
+                    <li>Следуйте 40 км до поворота на Кармаскалы</li>
+                    <li>В Кармаскалах поверните налево на ул. Советская</li>
+                    <li>Через 5 км поворот направо к селу Луневка</li>
+                    <li>Профилакторий будет справа от дороги</li>
+                </ol>
+            </div>
+        </div>
+    </div>
+</section>
+    
+    <!-- Футер -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="logo footer-logo">
+                        <i class="fas fa-spa"></i>
+                        <span>Профилакторий "Луневка"</span>
+                    </div>
+                    <p class="footer-description">
+                        Оздоровительный комплекс в экологически чистом районе на берегу реки Орда. 
+                        Идеальное место для отдыха и восстановления сил.
+                    </p>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Быстрые ссылки</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Главная</a></li>
+                        <li><a href="#about">О нас</a></li>
+                        <li><a href="#rooms">Номера</a></li>
+                        <li><a href="#services">Услуги</a></li>
+                        <li><a href="#contact">Контакты</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Услуги</h4>
+                    <ul class="footer-links">
+                        <li><a href="#rooms">Бронирование номеров</a></li>
+                        <li><a href="#services">Питание</a></li>
+                        <li><a href="#services">Экскурсии</a></li>
+                        <li><a href="#services">SPA-процедуры</a></li>
+                        <li><a href="#services">Прокат инвентаря</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Контакты</h4>
+                    <div class="footer-contact">
+                        <p><i class="fas fa-map-marker-alt"></i> с. Луневка, ул. Лесная, 15</p>
+                        <p><i class="fas fa-phone"></i> <a href="tel:+79191234567">+7 (919) 123-45-67</a></p>
+                        <p><i class="fas fa-envelope"></i> <a href="mailto:info@lunevka.ru">info@lunevka.ru</a></p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Профилакторий "Луневка". Все права защищены.</p>
+                <p>Сайт разработан для демонстрационных целей</p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Модальное окно бронирования -->
+    <div class="modal" id="bookingModal">
+        <div class="modal-content">
+            <div class="modal-close" id="modalClose">&times;</div>
+            <div class="modal-body" id="modalBody">
+                <!-- Содержимое модального окна будет заполнено через JavaScript -->
+            </div>
+        </div>
+    </div>
+    
+    <!-- Кнопка "Наверх" -->
+    <button class="scroll-to-top" id="scrollToTop" aria-label="Наверх">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+    
+    <script src="script.js"></script>
+</body>
+</html>
